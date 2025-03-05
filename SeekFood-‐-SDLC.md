@@ -17,6 +17,3 @@ As a user, I want to search for restaurants near my location so that I can find 
 3. The system ask user location
 4. Show restaurants lists
 5. When user click the restaurants, it shows summary of review
-
-
-Iteration 0 - Project setup 
